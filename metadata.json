@@ -1,0 +1,6 @@
+{
+  "name": "Byaan Daycare",
+  "description": "Private Nursery School in Leicester, East Midlands. Provider: Bushra Daycare Ltd.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
